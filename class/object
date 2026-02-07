@@ -1,0 +1,19 @@
+class Owner:
+    def __init__(self, name, address):
+        self.name = name
+        self.address = address
+
+
+class Dog:
+    def __init__(self, name, breed, owner):
+        self.name = name
+        self.breed = breed
+        self.owner = owner
+
+    def bark(self):
+        print("Woof Woof")
+
+
+Object Creation (Flow)
+owner1 = Owner("Sathish", "Chennai")
+dog1 = Dog("Tommy", "Country", owner1)
